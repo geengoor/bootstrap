@@ -1,0 +1,179 @@
+
+
+
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css" integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh" crossorigin="anonymous">	
+</head>  
+	<title>Simple HTML Interface</title>
+<body>
+<!--HEADER SECTION-->
+	<header class="bg-success p-3">
+		<p class="text-center"style="width: 2rem;"><h1>Bienvenue à la coopérative de MBADAKHOUNE</h1></p>
+		<nav class="navbar navbar-expand-lg bg-light">
+		<div class="container">
+		    	
+			<div class="collapse navbar-collapse">
+				<ul class="navbar-nav">
+			     		<li class="nav-item"><a href="#Acceuil"     class="nav-link">Acceuil </a></li>
+	    		     		<li class="nav-item"><a href="#Services"    class="nav-link">Services</a></li>
+			     		<li class="nav-item"><a href="#Témoignages" class="nav-link">Témoignages</a></li>
+    			     		<li class="nav-item"><a href="#Références"  class="nav-link">Références</a> </li>
+                           
+					<li><form class="navbar-form pull_right">
+					<input type ="text" style="width:150px" class="input-small" placeholder="Recherche">
+	    				<button type="submit" class="btn btn-primary btn-xs">
+					<span class="glyphicon glyphicon-eye-open"></span> 
+					 Chercher</button></li>
+    			</form>
+			</ul>
+			</div>
+		</div>
+  		</nav>
+	</header>
+
+	<main>
+	<div class="container"
+		<div class="row row-cols-1 row-cols-md-2 row-cols-lg-4"
+			<div class="col">
+				<section class="Acceuil"><h2>Qui sommes-nous? </h2>
+    				<p> 	Dans l'application de la politique gouvernementale, d'organiser les terroires nationaux en pôles agricloes et regrouper les paysans en coopérative.<br>
+		 			les paysans de de la commune de MBADAKHOUNE,situés dans le pôle centre se sont organisés en coopérative, pour pouvoir faire face aux problémes agricoles de leurs communes et de bénéficier des infrastructures de génie rural 
+                		</p>
+  				</section><br>
+			<!--</div>-->
+		
+                        <!--HEADER SERVICES-->
+			<section id="Services"><p><h3>Nos services</h3></p>
+			<div class="row">
+			        <div class="col-lg-4">
+				<div class="w-100 float-start"><img class="img-fluid-rounded" src=" images/arachide.webp" alt="poule"></div>
+			        </div>
+			        <div class="col-lg-3">
+				<h3>Agriculture</h3><p>Nous évoluons dans l'agriculture et l'élevage de vache laitière et de poulets de race goliath et distribution de semences et d'engrais chimique et organique</p>
+			        </div>
+			</div><br>
+
+			<div class="row">
+				<div class="col-lg-4">
+				<div class="w-100 float-start"><img class="img-fluid-rounded" src=" images/troupeau.webp" alt="poule"></div>
+			        </div>
+			        <div class="col-lg-4">
+				<h3>Elevage</h3><p><p>Nous évoluons dans l'agriculture et l'élevage de vache laitière et de poulets de race goliath et distribution de semences et d'engrais chimique et organique</p>
+			        </div>
+		        </div><br>
+	
+			<div class="row">
+				<div class="col-lg-4">
+				<div class="w-100 float-start"><img class="img-fluid-rounded" src=" images/forage.webp" alt="poule"></div>
+			        </div>
+			        <div class="col-lg-4">
+				<h3>Hydraulique</h3><p>Nous évoluons dans l'agriculture et l'élevage de vache laitière et de poulets de race goliath et distribution de semences et d'engrais chimique et organique</p>
+			        </div>
+		        </div><br>
+			
+			<div class="row">
+				<div class="col-lg-4">
+					<div class="w-100 float-start"><img class="img-fluid-rounded" src=" images/tracteur.webp" alt="poule"></div>
+			        </div>
+			        <div class="col-lg-4">
+					<h3>Mécanisation</h3><p>Nous évoluons dans l'agriculture et l'élevage de vache laitière et de poulets de race goliath et distribution de semences et d'engrais chimique et organique</p>
+			        </div>
+		        </div><br>
+			
+ 			</ div >
+			
+
+			</div>
+			</section><br><br> 
+
+
+			<!--HEADER TEMOIGNAGES-->
+			<section id="Témoignages">
+				<p><h3>Ils nous ont fait confiance</h3></p>
+					<div class="row">
+						<div class="col-md-2">
+							<div class="float-start"><img class="img-circle" style="width:80%" src=" images/gorgui.jpg" alt="gorgui"></div>
+			        		</div>
+			        		<div class="col-md-4">
+						<h4>Agriculteur</h4><p>Nous évoluons dans l'agriculture et l'élevage de vache laitière et de poulets de race goliath et distribution de semences et d'engrais chimique et organique</p>
+			        		</div>
+		        		<!--</div><br>-->
+
+					<!--<div class="col">-->
+						<div class="col-md-2">
+							<div class="float-start"><img class="img-circle-rounded" style="width:80%" src=" images/poules.jfif" alt="poule"></div>
+			        		</div>
+			        		<div class="col-md-4">
+						<h4>Aviculteur</h4><p>Nous évoluons dans l'agriculture et l'élevage de vache laitière et de poulets de race goliath et distribution de semences et d'engrais chimique et organique</p>
+			        		</div>
+		        		</div><br>
+        		</section>
+
+		<!--</div>-->
+			<!--CONTFACT FORM-->			
+			<section id="Références">
+			<h2>Contactez-nous</h2>
+			<form action="" class="row">
+				<div class="col-md-6">
+					<label clas"form-label" for="nom">Prénom et Nom</label>
+					<input class="form-control" type="text" id="nom" name="nom">
+				</div>
+
+				<div class="col-md-12">
+					<label clas"form-label" for="adresse">Adresse:</label>
+					<input class="form-control" type="text" id="adresse" name="adresse">
+				</div>
+
+				<div class="col-md-6">
+					<label clas"form-label" for="email">Email:</label>
+					<input class="form-control" type="text" id="nom" name="email">
+				</div>
+
+				<div class="col-md-4">
+					<label clas"form-label" for="Tel">Téléphone:</label>
+					<input class="form-control" type="number" id="tel" name="tel">
+				</div><br> <br> <br> <br>
+
+			
+				<div class="col-md-8">
+					<label for="Services"><h4>Services souhaités</h4></label><br>
+                     			<input type="checkbox"  name="Services" value="Agriculture"> AGRICULTURE
+                     			<input type="checkbox"  name="Services" value="Elevage" > ELEVAGE
+                     			<input type="checkbox"  name="Services" value="Mécanisation"> MECANIQUE 
+					<input type="checkbox"  name="Services" value="hydraulique"> HYDRAULIQUE
+					<br><br>
+				</div>
+
+				<div class="col-md-4">
+					<label for="Pôle"> Pôle agricole</label>
+                    			<select name="Pôle">
+                        		<option value="Senegal">Ouest</option>
+                        		<option value="Afrique">Est</option>
+                        		<option value="Europe">Centre</option>
+					<option value="Asie">Sud</option><br><br>
+                     			</select><br> <br>
+				</div>
+
+				<div class="col-md-6">
+                     			<label for="message">Message:</label><br>
+                      			<textarea name="message" rows="10" cols="50"></textarea> <br><br>
+
+                      			<button type="Envoyer">Evoyer</button>
+				</div>
+			</form>
+			</section>
+	</div>
+	</main>
+  	<footer class="bg-success" justify-content="center">
+   		<p>&copy; 2025 Gorgui. All rights reserved.</p>
+  	</footer>
+	</div>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+ 
+</html>
+
